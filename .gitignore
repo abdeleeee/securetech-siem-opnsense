@@ -1,0 +1,8 @@
+*.vmdk
+*.vmem
+*.vmss
+*.vmsd
+*.log
+*.bak
+.DS_Store
+Thumbs.db
